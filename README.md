@@ -29,9 +29,11 @@ same bars produce byte-identical action logs.
 
 ## Backtest (kit dev window, approximate local simulator)
 
-Dev window is a 136-bar downtrend (buy-and-hold ≈ −$862 on $10,000 paper,
-max drawdown −10.9%). This strategy: ≈ **+$115**, max drawdown −3.0%,
-51 trades; rolling 72h windows beat buy-and-hold in 8/9 starts
+Dev window is a 136-bar downtrend. Kit `grade-local` on it: this bot
+**+$109.39** net PnL on $10,000 paper (44 trades, 7 symbols, max drawdown
+2.98%, 0 rejected orders, guardrails met, reproduced byte for byte);
+buy-and-hold baseline **−$869.34** (max drawdown 10.92%). A local
+simulator's rolling 72h windows beat buy-and-hold in 8/9 starts
 (median +$196). The final window is forward data, so these numbers are a
 sanity check, not a promise.
 
