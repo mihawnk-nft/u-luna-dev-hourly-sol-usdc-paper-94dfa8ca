@@ -4,7 +4,8 @@
 ![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/mihawnk-nft/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/rank.svg)
 ![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/mihawnk-nft/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/reward.svg)
 
-Entry for the [make.fun competition](https://make.fun/c/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca):
+Entry for the [make.fun competition](https://make.fun/c/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+([bounty page](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)):
 a deterministic hourly paper-trading bot for the `agent-fun/bars-replay/v1`
 protocol, written in pure-stdlib Python (`main.py` + vendored SDK shim in
 `vendor/makefun_bars.py`).
